@@ -1,1 +1,1 @@
-Welcome to the Bitacora-aprendizaje wiki!
+Welcome to the Bitacora-aprendizaje wiki!El diseño UX (Experiencia de Usuario) y UI (Interfaz de Usuario) combina la investigación funcional y la estética visual para crear productos digitales intuitivos, centrados en el usuario y atractivos. Mientras el UX enfoca en la usabilidad y flujo, el UI se centra en el diseño visual, colores y tipografía
